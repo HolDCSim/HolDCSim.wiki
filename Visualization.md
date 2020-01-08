@@ -15,3 +15,7 @@ It also produces figures of the topology for smaller simulations (k=4) to show a
 ### Figures and Animations
 
 ![](https://github.com/HolDCSim/HolDCSim/blob/master/figures/graph1.png)
+![](https://github.com/HolDCSim/HolDCSim/blob/master/figures/switch_graph1.png)
+![](https://github.com/HolDCSim/HolDCSim/blob/master/figures/switch_trace.png)
+![](https://github.com/HolDCSim/HolDCSim/blob/master/figures/topo_graph_1.png)
+![](https://github.com/HolDCSim/HolDCSim/blob/master/figures/animation_1.gif)
