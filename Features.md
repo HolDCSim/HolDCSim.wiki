@@ -27,6 +27,9 @@
 
 
 ### Configuration
+
+A configuration file is included, with which the user can configure the different features included within HolDCSim. Below is a table which shows each of the parameters included in the configuration file, what the parameter changes, the format of the entry for that parameter, and for many of the parameters the default value the parameter is set to. 
+
 | Parameter 				| Description 										| Value 				|
 |---------------			|---------------									|---------------		|
 |`topo_type` 				| Network Topology to be used 						|`fattree`,`bcube`,`camcube`,`smalltopo`,`fbfly`,`flowtesttopo`	|
