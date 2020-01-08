@@ -14,5 +14,4 @@ It also produces figures of the topology for smaller simulations (k=4) to show a
 
 ### Figures and Animations
 
-[[figures/graph1.png]]
-![](figures/graph1.png)
+![](https://github.com/HolDCSim/HolDCSim/blob/master/figures/graph1.png)
