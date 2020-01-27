@@ -15,4 +15,4 @@ Another design element of HolDCSim is the ability to modify sleep state threshol
 
 The details on how these values are edited can be seen explained further in the [Features](https://github.com/HolDCSim/HolDCSim/wiki/Features) section as well.
 
-
+In addition to the core features mentioned above, we are currently developing a Visualization Tool to be paired with the simulator. This will generate tables, graphs, topologies, and animations to assist the user in quickly visualizing the results of the simulation aside from just raw data numbers being dumped to the log files. More information on this can be seen in the [Visualization](https://github.com/HolDCSim/HolDCSim/wiki/Visualization) section.
