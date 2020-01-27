@@ -11,4 +11,6 @@ We propose HolDCSim, a light-weight, holistic, extensible, event-driven data cen
 
 Our implementation allows the user to set different power consumption levels for the networking switches and servers. HolDCSim calculates the power usage throughout the entire experiment, depending on these values. This allows the user to not only analyze both the performance of the system configuration, but also the power efficiency of the system in addition to this. 
 
+Another design element of HolDCSim is the ability to modify sleep state thresholds for the various sleep levels of the networking devices in the experimental systems. This allows the user to customize how long it takes for the networking devices to enter the different levels of sleep to determine the optimal sleep state thresholds in order to optimize power consumption across the system. 
+
 
