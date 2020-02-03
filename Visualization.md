@@ -1,7 +1,7 @@
 ## Visualization Tool
 ### About
 
-We are currently developing a Power Visualization Tool to be paired with the simulator. Worked on Greg Kahl, supported by 
+We are currently developing a Power Visualization Tool to be paired with the simulator. Worked on Greg Kahl, supported by REU suupplement under the NSF Award.
 
 ### Tables
 The Visualization tool formats the output of the simulator in command line tables so the data is easy to analyze. 
