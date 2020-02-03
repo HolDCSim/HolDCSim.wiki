@@ -1,9 +1,10 @@
 # Features
 ## Table of Contents
 - [Experiments](###Experiments)
-- Configuration(#Configuration)
+- [Configuration](#Configuration)
+- [Configuration](###Configuration)
 ### Experiments
-**Linecard Network Experiment:** Experiment which implements sleep states in both the servers and line cards. Has the ability to use a global queue by user speicification. User can also set the amount of time each Line Card waits in the idle state before going into sleep. User can also set the job inter arrival time using the parameters.
+**Linecard Network Experiment:** Experiment which implements sleep states in both the servers and line cards. Has the ability to use a global queue by user specification. User can also set the amount of time each Line Card waits in the idle state before going into sleep. User can also set the job inter arrival time using the parameters.
 
 **Sleep Scale Experiment:** Experiment with 1 server, and provides 5 sleep states that the server can go into: Active state, idle state, shallow sleep state, deep sleep state, and deepest sleep state. This experiment allows users to explore CPU C-States in a server.
 
