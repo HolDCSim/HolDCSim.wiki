@@ -3,8 +3,8 @@
 ### Current Project Members
 The following individuals are members of the project team:
 * Fan Yao
-* Kathy N
-* Sai Santosh D
+* Kathy Nguyen
+* Sai Santosh Dayapule
 * Greg Kahl
 * Jingxin Wu
 * Bingqian Lu
@@ -13,6 +13,6 @@ The following individuals are members of the project team:
 
 ## Acknowledgements
 
-Thanks to NSF for supporting our project .  Grant Number CNS178133.  Kathy Nguyen was supported through a REU supplement under the NSF award. All of this work was performed when Fan Yao and Bingqian Lu were PhD students at George Washington University. 
+Kathy Nguyen and Greg Kahl were supported through a REU supplement under the NSF award. 
 
 
