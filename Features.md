@@ -2,7 +2,7 @@
 
 **Multi-Core, Multi-Socket server and Multi-linecard Switch simulations** Server are modeled as multiple cores on multiple socket with their own job execution queues and frequency state. The power model take this into account for Server power calculation. Similarly, Switches are modeled to have multiple line-cards on a common chassis, with their own buffering and performance and power states. 
 
-**packet or Flow level communication** Network communication can be modeled on a packet level or flow based for faster simulation. 
+**Packet or Flow level communication** Network communication can be modeled on a packet level or flow based for faster simulation. 
 
 **Implement Server Job scheduling policies** Server CPU allocation and frequency state transition policies. The policies can have holistic view of entire data center, for instance, Server CPU scheduling can affect and depend on the network performance scheduling. 
 
