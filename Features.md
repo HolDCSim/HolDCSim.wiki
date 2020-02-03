@@ -1,8 +1,10 @@
 # Features
 ## Table of Contents
-- [Experiments](###Experiments)
+- [Experiments](#Experiments)
 - [Configuration](#Configuration)
-- [Configuration](###Configuration)
+- [Topologies](#Topologies)
+- [Power Measurements](#Power Measurements)
+- [Sleep States](#Sleep States)
 ### Experiments
 **Linecard Network Experiment:** Experiment which implements sleep states in both the servers and line cards. Has the ability to use a global queue by user specification. User can also set the amount of time each Line Card waits in the idle state before going into sleep. User can also set the job inter arrival time using the parameters.
 
@@ -107,3 +109,12 @@ A configuration file is included, with which the user can configure the differen
 |`s4_provision`				| Percentage of servers required to be in the s4 sleep state during ERover Experiment 	| _Integer_ |
 |`sampling_rate`			| The number of samples which are calculated and logged for server and switch graphs 	| _Integer_ |
 |`frames`					| The number of frames for which data is collected for topology animation 				| _Integer_ |
+
+
+### Topologies
+
+
+### Power Measurements
+
+
+### Sleep States
