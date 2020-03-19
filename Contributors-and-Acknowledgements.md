@@ -13,6 +13,6 @@ The following individuals are members of the project team:
 
 ## Acknowledgements
 
-Kathy Nguyen and Greg Kahl were supported through a REU supplement under the NSF award. 
+This material is based in part upon work supported by the National Science Foundation under Grant Number CNS178133. Kathy Nguyen was supported through a REU supplement under the NSF award. All of this work was performed when Fan Yao and Bingqian Lu were PhD students at GWU.
 
 
