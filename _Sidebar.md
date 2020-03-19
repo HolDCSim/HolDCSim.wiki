@@ -2,7 +2,7 @@
 
 ### [Features](https://github.com/HolDCSim/HolDCSim/wiki/Features)
 
-### [Project Ideas] (https://github.com/HolDCSim/HolDCSim/wiki/Project-Ideas-for-simulator)
+### [Project Ideas](https://github.com/HolDCSim/HolDCSim/wiki/Project-Ideas-for-simulator)
 
 ### [Visualization](https://github.com/HolDCSim/HolDCSim/wiki/Visualization)
 
