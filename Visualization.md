@@ -1,10 +1,10 @@
 ## Visualization Tool
 ### About
 
-We are currently developing a Power Visualization Tool to be paired with the simulator. Worked on Greg Kahl, supported by REU supplement under the NSF Award.
+We are currently developing a Power Visualization Tool to be paired with the simulator. Worked on by Greg Kahl, supported by REU supplement under the NSF Award.
 
 ### Tables
-The Visualization tool formats the output of the simulator in command line tables so the data is easy to analyze. 
+The Visualization tool formats the simulator's output from command line tables to visual graphs so the data is easy to analyze. 
 
 ### Graphs
 In addition to the tables, the Visualization Tool produces graphs showing the sleep states of both switches and servers within the simulation. It produces graphs that show the total number of devices in each of the sleep states throughout the duration of the simulation, and can also show the sleep state trace of specific devices specified by the user.
